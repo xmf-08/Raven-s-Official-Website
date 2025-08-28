@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mukhammadyusuf Khakimov — Raven</title>
+  <meta name="description" content="Official personal website of Mukhammadyusuf Khakimov (Raven): student, Android developer, public speaker, and researcher. Projects, skills, achievements, and contact." />
+  <link rel="icon" href="https://github.com/xmf-08/Raven-s-Official-Website/blob/main/itsme.JPG?raw=true" type="image/jpeg" />
+
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --card: #12161b;
+      --muted: #8a96a3;
+      --text: #e9eef3;
+      --brand: #7c5cff;
+      --brand-2: #00e0a4;
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: ui-sans-serif, system-ui, sans-serif; color: var(--text); background: radial-gradient(1000px 600px at 80% -10%, rgba(124,92,255,0.18), transparent 60%), radial-gradient(800px 400px at -10% 10%, rgba(0,224,164,0.12), transparent 60%), var(--bg); line-height:1.6; }
+    a { color: var(--brand); text-decoration:none; }
+    a:hover { text-decoration: underline; }
+    .container { width: min(1100px, 92%); margin:0 auto; }
+
+    header { position: sticky; top:0; backdrop-filter: blur(10px); background: rgba(11,13,16,0.7); border-bottom:1px solid rgba(255,255,255,0.06); z-index:10; }
+    .nav { display:flex; justify-content:space-between; align-items:center; padding:14px 0; }
+    .brand { font-weight:700; display:flex; align-items:center; gap:10px; }
+    .dot { width:10px; height:10px; border-radius:999px; background: linear-gradient(135deg,var(--brand),var(--brand-2)); box-shadow:0 0 16px rgba(124,92,255,0.8); }
+    nav a { margin-left:20px; font-weight:600; opacity:0.85; color: var(--text); }
+    nav a:hover { opacity:1; }
+
+    .hero { display:grid; grid-template-columns:1.2fr 0.8fr; gap:40px; align-items:center; padding:72px 0; }
+    .title { font-size:clamp(28px,5vw,46px); line-height:1.15; margin:0 0 12px; }
+    .subtitle { font-size:clamp(16px,2.2vw,20px); color: var(--muted); margin:0 0 22px; }
+    .cta { display:flex; gap:12px; flex-wrap:wrap; }
+    .btn { padding:12px 18px; border-radius:14px; font-weight:700; border:1px solid transparent; cursor:pointer; }
+    .btn.primary { background: linear-gradient(135deg,var(--brand),var(--brand-2)); color:#081014; }
+    .btn.ghost { border-color: rgba(255,255,255,0.14); color: var(--text); background: rgba(255,255,255,0.02); }
+
+    .portrait { width:100%; aspect-ratio:1; border-radius:24px; border:1px solid rgba(255,255,255,0.08); display:grid; place-items:center; font-size:82px; background-size: cover; background-position: center; }
+
+    section { padding:70px 0; }
+    h2 { font-size:28px; margin-bottom:22px; }
+    .grid { display:grid; gap:18px; }
+    .cards { grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); }
+    .card { background: var(--card); border-radius:18px; padding:16px; border:1px solid rgba(255,255,255,0.08); box-shadow:0 8px 24px rgba(0,0,0,0.28); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+    .card:hover { transform: translateY(-2px); border-color: rgba(124,92,255,0.45); box-shadow:0 10px 30px rgba(124,92,255,0.25); }
+    .muted { color: var(--muted); }
+
+    .kpis { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:14px; }
+    .kpi { background: rgba(255,255,255,0.03); border:1px dashed rgba(255,255,255,0.12); padding:12px; border-radius:14px; text-align:center; }
+    .kpi b { display:block; font-size:22px; }
+
+    footer { padding:28px 0 60px; border-top:1px solid rgba(255,255,255,0.06); color: var(--muted); text-align:center; }
+
+    form label { display:block; margin:8px 0 6px; font-weight:700; }
+    input, textarea { width:100%; padding:12px; border-radius:12px; border:1px solid rgba(255,255,255,0.12); background: rgba(255,255,255,0.03); color: var(--text); }
+    input:focus, textarea:focus { outline:2px solid rgba(124,92,255,0.55); border-color: rgba(124,92,255,0.55); }
+    button { cursor:pointer; border:none; }
+    @media(max-width:900px){.hero{grid-template-columns:1fr;}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><span class="dot"></span> Raven</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="home">
+      <div>
+        <h1 class="title">Hi, I’m <span style="background:linear-gradient(135deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent;">Mukhammadyusuf Khakimov</span> — Raven</h1>
+        <p class="subtitle">17-year-old Student, Android Developer, AI Researcher, and Public Speaker from Margilan, Uzbekistan.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn ghost" href="#achievements">Achievements</a>
+          <a class="btn ghost" href="https://github.com/xmf-08/Raven-s-Official-Website/blob/main/CV_MKH.pdf?raw=true" download>Download CV</a>
+          <a class="btn ghost" href="https://github.com/xmf-08/xmf-08/blob/main/README.md" target="_blank">Portfolio</a>
+        </div>
+        <div class="kpis">
+          <div class="kpi"><b>17</b><span class="muted">Age</span></div>
+          <div class="kpi"><b>3h/day</b><span class="muted">Training</span></div>
+          <div class="kpi"><b>IELTS 7.5</b><span class="muted">Certified</span></div>
+        </div>
+      </div>
+      <div class="portrait" style="background-image:url('https://github.com/xmf-08/Raven-s-Official-Website/blob/main/itsme.JPG?raw=true');"></div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="grid" style="grid-template-columns:1.1fr 0.9fr;gap:20px;">
+        <div class="card">
+          <p>I’m Raven (real name: <strong>Mukhammadyusuf Khakimov</strong>). I love exploring, learning, coding, public speaking, and making things that improve people’s lives.</p>
+          <p class="muted">Languages: English • Russian • Uzbek</p>
+        </div>
+        <div class="card">
+          <p class="muted">Currently studying for SAT, pursuing business management, and expanding Android dev skills. Open to collaborations.</p>
+          <p>Outside studies: running, calisthenics, jump rope, reading, and building projects for community.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="grid cards">
+        <div class="card"><h3>Android & Code</h3><p class="muted">Kotlin • Java • Python • Firebase • Git • Jetpack Compose • AI API integration</p></div>
+        <div class="card"><h3>Communication</h3><p class="muted">Public speaking • Leadership • Teaching • Content creation</p></div>
+        <div class="card"><h3>Interests</h3><p class="muted">Business • Travel • Fitness • Books</p></div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid cards">
+        <div class="card">
+          <h3>MediPulse Pharmacy App</h3>
+          <p class="muted">A pharmacy management app deployed in my family pharmacy and sold to two other local pharmacies. Streamlines inventory, sales, and customer management.</p>
+          <p><a href="https://github.com/xmf-08/xmf-08" target="_blank">View Repo</a></p>
+        </div>
+        <div class="card">
+          <h3>Comparative AI Research</h3>
+          <p class="muted">Research on AI vs human reasoning. Top 16 out of 500+ participants in Hogwarts AI Camp, New Uzbekistan University.</p>
+          <p><a href="https://github.com/xmf-08/Raven-s-Official-Website/blob/main/HogwartsReasechrResultsMuhammadyusufHakimov.xlsx?raw=true" target="_blank">Results</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="achievements">
+      <h2>Achievements & Highlights</h2>
+      <div class="grid cards">
+        <div class="card">
+          <h3>Best Debater – Fergana & Margilan</h3>
+          <p class="muted">Recognized by Ibrat Debate. Served as judge and organizer later.</p>
+          <img src="https://github.com/xmf-08/Raven-s-Official-Website/blob/main/Fergana.jpg?raw=true" style="width:100%;border-radius:12px;margin-top:8px;">
+          <img src="https://github.com/xmf-08/Raven-s-Official-Website/blob/main/Margilan.jpg?raw=true" style="width:100%;border-radius:12px;margin-top:8px;">
+        </div>
+        <div class="card">
+          <h3>MUN Best Speaker</h3>
+          <p class="muted">Won Best Speaker & team collaboration awards.</p>
+          <img src="https://github.com/xmf-08/Raven-s-Official-Website/blob/main/munBestSpeaker.jpg?raw=true" style="width:100%;border-radius:12px;margin-top:8px;">
+        </div>
+        <div class="card">
+          <h3>Hogwarts AI Camp</h3>
+          <p class="muted">Selected from 500+ applicants for elite AI research program.</p>
+          <img src="https://github.com/xmf-08/Raven-s-Official-Website/blob/main/newUzbekistanCamp.jpg?raw=true" style="width:100%;border-radius:12px;margin-top:8px;">
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="grid" style="grid-template-columns:1fr 1fr;">
+        <div class="card">
+          <p>Want to collaborate or say hi? Send me a message or DM.</p>
+          <p><strong>Email:</strong> <a href="mailto:muhammadyusuf020208@gmail.com">muhammadyusuf020208@gmail.com</a></p>
+          <p><strong>GitHub:</strong> <a href="https://github.com/xmf-08">github.com/xmf-08</a></p>
+          <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mukhammadyusuf-khakimov-21a195250/">linkedin.com/in/mukhammadyusuf-khakimov-21a195250/</a></p>
+          <p class="muted">Languages: English • Russian • Uzbek</p>
+        </div>
+        <form class="card" onsubmit="return handleSubmit(event)">
+          <label for="name">Your Name</label>
+          <input id="name" name="name" required placeholder="John Doe" />
+          <label for="email">Email</label>
+          <input id="email" type="email" name="email" required placeholder="john@email.com" />
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required placeholder="Hi Raven, I’d like to..."></textarea>
+          <button class="btn primary" type="submit">Send</button>
+          <p id="formStatus" class="muted" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Mukhammadyusuf Khakimov — Raven. All rights reserved.</footer>
+
+  <script>
+    function handleSubmit(e){
+      e.preventDefault();
+      const name=document.getElementById('name').value.trim();
+      const email=document.getElementById('email').value.trim();
+      const message=document.getElementById('message').value.trim();
+      const status=document.getElementById('formStatus');
+      const mail=`mailto:muhammadyusuf020208@gmail.com?subject=Message from ${encodeURIComponent(name)}&body=${encodeURIComponent(message+'\n\nFrom: '+name+' <'+email+'>')}`;
+      window.location.href=mail;
+      status.textContent='Opening your email app...';
+      return false;
+    }
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
