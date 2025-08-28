@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mukhammadyusuf Khakimov — Raven</title>
+  <meta name="description" content="Official personal website of Mukhammadyusuf Khakimov (Raven): student, Android developer, public speaker and learner. Projects, skills, and contact." />
+  <meta name="keywords" content="Mukhammadyusuf Khakimov,Raven,Android developer,student,portfolio,Uzbekistan,public speaking,projects" />
+  <link rel="canonical" href="https://your-username.github.io/" />
+  
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mukhammadyusuf Khakimov — Raven" />
+  <meta property="og:description" content="Projects, skills, and ways to contact Raven." />
+  <meta property="og:url" content="https://your-username.github.io/" />
+  <meta property="og:image" content="https://your-username.github.io/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mukhammadyusuf Khakimov — Raven" />
+  <meta name="twitter:description" content="Projects, skills, and ways to contact Raven." />
+  <meta name="twitter:image" content="https://your-username.github.io/og-image.jpg" />
+
+  <!-- Favicon (optional, 1×1 transparent) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🦅</text></svg>">
+
+  <!-- Schema.org JSON-LD for Person & WebSite -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mukhammadyusuf Khakimov",
+    "alternateName": "Raven",
+    "jobTitle": "Student / Android Developer",
+    "description": "Curious learner, builder of simple things that help people.",
+    "url": "https://your-username.github.io/",
+    "sameAs": [
+      "https://github.com/your-username",
+      "https://www.linkedin.com/in/your-handle",
+      "https://www.instagram.com/your-handle"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "url": "https://your-username.github.io/",
+    "name": "Mukhammadyusuf Khakimov — Raven",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://your-username.github.io/?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0b0d10;
+      --card: #12161b;
+      --muted: #8a96a3;
+      --text: #e9eef3;
+      --brand: #7c5cff; /* accent */
+      --brand-2: #00e0a4; /* secondary accent */
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+      color: var(--text);
+      background: radial-gradient(1000px 600px at 80% -10%, rgba(124,92,255,0.18), transparent 60%),
+                  radial-gradient(800px 400px at -10% 10%, rgba(0,224,164,0.12), transparent 60%),
+                  var(--bg);
+      line-height: 1.6;
+      letter-spacing: 0.2px;
+    }
+    a { color: var(--brand); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Container */
+    .container { width: min(1100px, 92%); margin: 0 auto; }
+
+    /* Navbar */
+    header {
+      position: sticky; top: 0; z-index: 10;
+      backdrop-filter: blur(10px);
+      background: rgba(11,13,16,0.6);
+      border-bottom: 1px solid rgba(255,255,255,0.06);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+    .brand .dot { width: 10px; height: 10px; border-radius: 999px; background: linear-gradient(135deg, var(--brand), var(--brand-2)); box-shadow: 0 0 16px rgba(124,92,255,0.8); }
+    nav a { margin-left: 20px; font-weight: 600; color: var(--text); opacity: 0.85; }
+    nav a:hover { opacity: 1; }
+
+    /* Hero */
+    .hero { padding: 72px 0; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; align-items: center; }
+    .title { font-size: clamp(28px, 5vw, 46px); line-height: 1.15; margin: 0 0 12px; }
+    .subtitle { font-size: clamp(16px, 2.2vw, 20px); color: var(--muted); margin: 0 0 22px; }
+    .cta { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 12px 18px; border-radius: 14px; font-weight: 700; border: 1px solid transparent; }
+    .btn.primary { background: linear-gradient(135deg, var(--brand), var(--brand-2)); color: #081014; }
+    .btn.ghost { border-color: rgba(255,255,255,0.14); color: var(--text); background: rgba(255,255,255,0.02); }
+
+    .portrait {
+      width: 100%; aspect-ratio: 1; border-radius: 24px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+      border: 1px solid rgba(255,255,255,0.08);
+      display: grid; place-items: center; font-size: 82px;
+    }
+
+    /* Sections */
+    section { padding: 70px 0; }
+    h2 { font-size: 28px; margin: 0 0 22px; }
+    .grid { display: grid; gap: 18px; }
+    .cards { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .card {
+      background: var(--card);
+      border-radius: 18px; padding: 16px; border: 1px solid rgba(255,255,255,0.08);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.28);
+      transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease;
+    }
+    .card:hover { transform: translateY(-2px); border-color: rgba(124,92,255,0.45); box-shadow: 0 10px 30px rgba(124,92,255,0.25); }
+
+    .muted { color: var(--muted); }
+
+    .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
+    .kpi { background: rgba(255,255,255,0.03); border: 1px dashed rgba(255,255,255,0.12); padding: 12px; border-radius: 14px; text-align: center; }
+    .kpi b { font-size: 22px; display: block; }
+
+    /* Footer */
+    footer { padding: 28px 0 60px; color: var(--muted); border-top: 1px solid rgba(255,255,255,0.06); }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><span class="dot" aria-hidden="true"></span> Raven</div>
+      <nav aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div>
+        <h1 class="title">Hi, I’m <span style="background: linear-gradient(135deg, var(--brand), var(--brand-2)); -webkit-background-clip: text; background-clip: text; color: transparent;">Mukhammadyusuf Khakimov</span> — Raven</h1>
+        <p class="subtitle">Student & Android developer from Uzbekistan. I love building simple, useful things and sharing what I learn.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn ghost" href="#contact">Contact Me</a>
+          <a class="btn ghost" href="resume.pdf" download>Download CV</a>
+        </div>
+        <div class="kpis" role="list">
+          <div class="kpi" role="listitem"><b id="years">17</b><span class="muted">Age</span></div>
+          <div class="kpi" role="listitem"><b>3h/day</b><span class="muted">Training</span></div>
+          <div class="kpi" role="listitem"><b>IELTS ✓</b><span class="muted">University-ready</span></div>
+        </div>
+      </div>
+      <div class="portrait" aria-label="Raven avatar">🦅</div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="grid" style="grid-template-columns: 1.1fr 0.9fr; gap: 20px;">
+        <div class="card">
+          <p>
+            I’m Raven (real name: <strong>Mukhammadyusuf Khakimov</strong>). I enjoy exploring new places, meeting people, and creating things that make life easier. 
+            I’m comfortable with public speaking and planning, and I like sharing what I learn.
+          </p>
+          <p class="muted">Languages: English • Russian • Uzbek</p>
+        </div>
+        <div class="card">
+          <p class="muted">Currently studying for SAT • Interested in business management and AI engeneering • Public speaker, won number of nominations(in Ibrat Debate, MUNs, and University camps specialized for debates) • Junior Android dev with Kotlin/Java basics • Open to collaborations.</p>
+          <p>When I’m not studying, you’ll find me training (running, calisthenics, jump rope) or reading.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="grid cards">
+        <div class="card">
+          <h3>Android & Code</h3>
+          <p class="muted">Kotlin • Java • Basics of JavaScript • Git/GitHub • IntelliJ IDEA • +100 apps • 2 years of experience</p>
+        </div>
+        <div class="card">
+          <h3>Communication</h3>
+          <p class="muted">Public speaking • Planning • Teaching • Content creation</p>
+        </div>
+        <div class="card">
+          <h3>Interests</h3>
+          <p class="muted">Business • Travel • Fitness • Books</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid cards">
+        <article class="card">
+          <h3>Project One</h3>
+          <p class="muted">Short description of what it does and why it’s useful.</p>
+          <p><a href="#" aria-label="Open Project One">View</a> · <a href="#" aria-label="Open code for Project One">Code</a></p>
+        </article>
+        <article class="card">
+          <h3>Project Two</h3>
+          <p class="muted">Another project, tool, or article. Keep it concise.</p>
+          <p><a href="#">View</a> · <a href="#">Code</a></p>
+        </article>
+        <article class="card">
+          <h3>Speaking/Content</h3>
+          <p class="muted">Talks, threads, or videos where I explain ideas clearly.</p>
+          <p><a href="#">Highlights</a></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="card">
+          <p>Want to collaborate or say hi? Send me an email or DM.</p>
+          <p><strong>Email:</strong> <a href="mailto:you@example.com">you@example.com</a></p>
+          <p><strong>Instagram:</strong> <a href="https://instagram.com/your-handle">@your-handle</a></p>
+          <p><strong>GitHub:</strong> <a href="https://github.com/your-username">github.com/your-username</a></p>
+          <p class="muted">Prefer English, Russian, or Uzbek.</p>
+        </div>
+        <form class="card" onsubmit="return handleSubmit(event)" aria-label="Quick message form">
+          <label for="name">Your name</label>
+          <input id="name" name="name" required placeholder="John" />
+          <label for="email">Email</label>
+          <input id="email" type="email" name="email" required placeholder="john@email.com" />
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required placeholder="Hi Raven, I’d like to..."></textarea>
+          <button class="btn primary" type="submit">Send</button>
+          <p id="formStatus" class="muted" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Mukhammadyusuf Khakimov — Raven. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    // Simple form handler (no backend). Opens mailto and shows a message.
+    function handleSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const status = document.getElementById('formStatus');
+      const mail = `mailto:you@example.com?subject=Message from ${encodeURIComponent(name)}&body=${encodeURIComponent(message + '\n\nFrom: ' + name + ' <' + email + '>')}`;
+      window.location.href = mail;
+      status.textContent = 'Opening your email app...';
+      return false;
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <style>
+    /* Simple form styles (placed after for higher specificity) */
+    form label { display:block; margin: 8px 0 6px; font-weight: 700; }
+    input, textarea { width: 100%; padding: 12px 12px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.12); background: rgba(255,255,255,0.03); color: var(--text); }
+    input:focus, textarea:focus { outline: 2px solid rgba(124,92,255,0.55); border-color: rgba(124,92,255,0.55); }
+    button { cursor: pointer; border: none; }
+  </style>
+</body>
+</html>
